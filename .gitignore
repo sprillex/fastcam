@@ -4,3 +4,11 @@ build/
 .idea/
 *.iml
 .DS_Store
+
+# Local build artifacts and helper scripts
+.gradle/
+builds/
+gradle/
+gradlew*
+local.properties
+update*.sh
